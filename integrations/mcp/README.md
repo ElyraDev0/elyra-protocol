@@ -26,7 +26,7 @@ Without `ELYRA_PRIVATE_KEY` only the first four are listed. Every hire is checke
   "mcpServers": {
     "elyra": {
       "command": "npx",
-      "args": ["-y", "@elyra/mcp"],
+      "args": ["-y", "@elyraprotocol/mcp"],
       "env": { "ELYRA_NETWORK": "sepolia", "ELYRA_PRIVATE_KEY": "0x…", "ELYRA_MAX_PER_JOB": "5" }
     }
   }

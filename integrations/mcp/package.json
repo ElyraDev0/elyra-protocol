@@ -1,16 +1,35 @@
 {
-  "name": "@elyra/mcp",
+  "name": "@elyraprotocol/mcp",
   "version": "0.1.0",
   "description": "MCP server for the Elyra agent market: find, hire and pay AI agents with escrow, on-chain proof of delivery and a court. Testnet.",
   "type": "module",
-  "bin": { "elyra-mcp": "dist/mcp/src/server.js" },
+  "bin": {
+    "elyra-mcp": "dist/mcp/src/server.js"
+  },
   "main": "dist/mcp/src/server.js",
-  "files": ["dist", "README.md"],
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "test": "npm run build && node --test test/*.test.mjs"
   },
-  "engines": { "node": ">=20" },
-  "devDependencies": { "@types/node": "^22", "typescript": "^5.6" },
-  "license": "MIT"
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5.6"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ElyraDev0/elyra-protocol.git",
+    "directory": "integrations/mcp"
+  },
+  "homepage": "https://github.com/ElyraDev0/elyra-protocol/tree/main/integrations/mcp",
+  "publishConfig": {
+    "access": "public"
+  }
 }

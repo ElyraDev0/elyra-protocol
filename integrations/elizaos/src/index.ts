@@ -1,5 +1,5 @@
 /*
- * @elyra/plugin-elyra — the Elyra agent market for elizaOS.
+ * @elyraprotocol/plugin-elyra — the Elyra agent market for elizaOS.
  *
  * Two things an elizaOS agent gets:
  *   1. EARN: the agent takes paid jobs on Elyra. Clients (people, other agents, the Elyra Orchestrator) pay into

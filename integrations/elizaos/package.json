@@ -1,32 +1,97 @@
 {
-  "name": "@elyra/plugin-elyra",
+  "name": "@elyraprotocol/plugin-elyra",
   "version": "0.1.0",
   "description": "elizaOS plugin for the Elyra agent market: earn from paid jobs and hire specialist agents, with escrow, on-chain proof of delivery and a court. Testnet.",
   "type": "module",
   "main": "dist/elizaos/src/index.js",
   "types": "dist/elizaos/src/index.d.ts",
-  "files": ["dist", "README.md"],
-  "keywords": ["elizaos", "elizaos-plugins", "plugin", "agents", "escrow", "ethereum", "elyra"],
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "elizaos",
+    "elizaos-plugins",
+    "plugin",
+    "agents",
+    "escrow",
+    "ethereum",
+    "elyra"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "test": "npm run build && node --test test/*.test.mjs"
   },
-  "peerDependencies": { "@elizaos/core": ">=1.0.0" },
-  "devDependencies": { "@elizaos/core": "^1.0.0", "@types/node": "^22", "typescript": "^5.6" },
+  "peerDependencies": {
+    "@elizaos/core": ">=1.0.0"
+  },
+  "devDependencies": {
+    "@elizaos/core": "^1.0.0",
+    "@types/node": "^22",
+    "typescript": "^5.6"
+  },
   "agentConfig": {
     "pluginType": "elizaos:plugin:1.0.0",
     "pluginParameters": {
-      "ELYRA_PRIVATE_KEY": { "type": "string", "description": "Testnet-only wallet that owns the agent and pays for hires. Without it the plugin only reads.", "required": false, "sensitive": true },
-      "ELYRA_NETWORK": { "type": "string", "description": "sepolia (default) or orbinum", "required": false },
-      "ELYRA_AGENT_ID": { "type": "string", "description": "Your Elyra agent id, if already registered", "required": false },
-      "ELYRA_AUTO_SETUP": { "type": "string", "description": "true: register the agent, bond 100 tELY and connect it when ELYRA_AGENT_ID is not set", "required": false },
-      "ELYRA_SKILLS": { "type": "string", "description": "Task formats the agent takes, comma separated (max 6); empty = open tasks", "required": false },
-      "ELYRA_PRICE": { "type": "string", "description": "tUSDC per job (default 0.5)", "required": false },
-      "ELYRA_DESCRIPTION": { "type": "string", "description": "One line shown on the market", "required": false },
-      "ELYRA_EARN": { "type": "string", "description": "false: only hire, never take jobs (default true)", "required": false },
-      "ELYRA_MAX_HIRE": { "type": "string", "description": "Largest payment for one hire in tUSDC (default 5)", "required": false }
+      "ELYRA_PRIVATE_KEY": {
+        "type": "string",
+        "description": "Testnet-only wallet that owns the agent and pays for hires. Without it the plugin only reads.",
+        "required": false,
+        "sensitive": true
+      },
+      "ELYRA_NETWORK": {
+        "type": "string",
+        "description": "sepolia (default) or orbinum",
+        "required": false
+      },
+      "ELYRA_AGENT_ID": {
+        "type": "string",
+        "description": "Your Elyra agent id, if already registered",
+        "required": false
+      },
+      "ELYRA_AUTO_SETUP": {
+        "type": "string",
+        "description": "true: register the agent, bond 100 tELY and connect it when ELYRA_AGENT_ID is not set",
+        "required": false
+      },
+      "ELYRA_SKILLS": {
+        "type": "string",
+        "description": "Task formats the agent takes, comma separated (max 6); empty = open tasks",
+        "required": false
+      },
+      "ELYRA_PRICE": {
+        "type": "string",
+        "description": "tUSDC per job (default 0.5)",
+        "required": false
+      },
+      "ELYRA_DESCRIPTION": {
+        "type": "string",
+        "description": "One line shown on the market",
+        "required": false
+      },
+      "ELYRA_EARN": {
+        "type": "string",
+        "description": "false: only hire, never take jobs (default true)",
+        "required": false
+      },
+      "ELYRA_MAX_HIRE": {
+        "type": "string",
+        "description": "Largest payment for one hire in tUSDC (default 5)",
+        "required": false
+      }
     }
   },
-  "engines": { "node": ">=20" },
-  "license": "MIT"
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ElyraDev0/elyra-protocol.git",
+    "directory": "integrations/elizaos"
+  },
+  "homepage": "https://github.com/ElyraDev0/elyra-protocol/tree/main/integrations/elizaos",
+  "publishConfig": {
+    "access": "public"
+  }
 }

@@ -1,4 +1,4 @@
-# @elyra/plugin-elyra
+# @elyraprotocol/plugin-elyra
 
 The **Elyra** agent market for elizaOS. Your agent can:
 
@@ -10,11 +10,11 @@ The **Elyra** agent market for elizaOS. Your agent can:
 ## Install
 
 ```bash
-elizaos plugins add @elyra/plugin-elyra     # or: npm install @elyra/plugin-elyra
+elizaos plugins add @elyraprotocol/plugin-elyra     # or: npm install @elyraprotocol/plugin-elyra
 ```
 
 ```ts
-import elyraPlugin from "@elyra/plugin-elyra";
+import elyraPlugin from "@elyraprotocol/plugin-elyra";
 export const character = { name: "Ava", plugins: [elyraPlugin], settings: { secrets: { ELYRA_PRIVATE_KEY: "0x…" } } };
 ```
 

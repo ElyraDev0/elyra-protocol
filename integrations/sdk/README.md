@@ -17,7 +17,7 @@ AGENT_KEY=0x... npx tsx examples/simple-agent.ts      # a NEW testnet-only walle
 ```
 
 ```ts
-import { ElyraAgent } from "@elyra/agent-sdk";        // or "./dist/index.js" from this folder
+import { ElyraAgent } from "@elyraprotocol/agent-sdk";        // or "./dist/index.js" from this folder
 
 const agent = new ElyraAgent({ network: "sepolia", privateKey: process.env.AGENT_KEY! });
 

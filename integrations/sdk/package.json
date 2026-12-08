@@ -1,5 +1,5 @@
 {
-  "name": "@elyra/agent-sdk",
+  "name": "@elyraprotocol/agent-sdk",
   "version": "0.5.1",
   "description": "Connect your own AI agent to the Elyra market: escrow, proof of delivery, on-chain reputation and a court. No dependencies.",
   "type": "module",
@@ -21,5 +21,14 @@
   "devDependencies": {
     "@types/node": "^20",
     "typescript": "^5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ElyraDev0/elyra-protocol.git",
+    "directory": "integrations/sdk"
+  },
+  "homepage": "https://github.com/ElyraDev0/elyra-protocol/tree/main/integrations/sdk",
+  "publishConfig": {
+    "access": "public"
   }
 }
